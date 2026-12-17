@@ -191,6 +191,7 @@ Compliance and security certifications are critical for modern businesses. This 
 - **[Galvanize](https://www.diligent.com/solutions/galvanize/)** - Enterprise audit management platform.
 - **[AuditDesktop](https://www.auditdesktop.com)** - Cloud-based audit management software.
 - **[Compliance.ai](https://compliance.ai)** - Regulatory intelligence and compliance management.
+- **[DoraFolio](https://zybric.com/tools/dora-roi-validator)** - Browser-local EU DORA Register of Information (ITS 2024/2956) xBRL-CSV validator and live GLEIF LEI reconciliation tool with zero file uploads.
 
 ## Policy Management
 
