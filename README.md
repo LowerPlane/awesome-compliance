@@ -239,6 +239,8 @@ Compliance and security certifications are critical for modern businesses. This 
 - **[CyberGRX](https://www.cybergrx.com)** - Third-party cyber risk exchange.
 - **[Venminder](https://venminder.com)** - Vendor risk management software.
 - **[Privva](https://www.privva.com)** - Vendor risk and contract management.
+- **[SheetShield](https://getsheetshield.com)** - Browser-local Excel (.xlsx) security questionnaire filler (CAIQ, SIG Lite) that patches target OOXML cells directly to preserve dropdowns, formulas, and formatting, with an MIT [open-source OOXML patcher](https://github.com/xiangxu115/xlsx-cell-patcher).
+
 
 ## Access Management & Identity
 
