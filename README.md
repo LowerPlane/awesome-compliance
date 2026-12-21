@@ -184,6 +184,7 @@ Compliance and security certifications are critical for modern businesses. This 
 - **[LowerPlane](https://lowerplane.com)** - Automated audit preparation and continuous compliance monitoring with real-time evidence collection.
 - **[Drata](https://drata.com)** - Continuous compliance monitoring and automated audit preparation.
 - **[Vanta](https://vanta.com)** - Automated compliance monitoring and audit management.
+- **[NeoMundi Evidence Verify](https://github.com/neomundi-io/neomundi-evidence-gateway)** - Apache-2.0 CLI for independently checking the integrity and signatures of saved AI measurement evidence in an audit.
 - **[Secureframe](https://secureframe.com)** - Audit automation and compliance management.
 - **[AuditBoard](https://www.auditboard.com)** - Connected audit and risk platform.
 - **[TeamMate](https://www.wolterskluwer.com/en/solutions/teammate-audit)** - Audit management software by Wolters Kluwer.
