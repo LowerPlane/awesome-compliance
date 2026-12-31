@@ -72,6 +72,7 @@ Compliance and security certifications are critical for modern businesses. This 
 - **[Eramba](https://www.eramba.org)** - Open-source GRC platform for risk and compliance management.
 - **[SimpleRisk](https://www.simplerisk.com)** - Open-source risk management tool with compliance tracking.
 - **[Ciso Assistant](https://github.com/intuitem/ciso-assistant-community)** - Open-source GRC platform for managing compliance frameworks.
+- **[BackupCert](https://github.com/zybric/backupcert)** - Open-source (MIT), zero-egress PostgreSQL backup restore verification CLI with row/SQL assertions, measured RTO, and Ed25519-signed compliance reports.
 
 ## GRC Platforms
 
